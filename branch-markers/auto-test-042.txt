@@ -1,0 +1,2 @@
+branch=feature/auto-test-042
+iteration=42
